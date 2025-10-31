@@ -42,5 +42,5 @@ The project uses a database containing the following tables:
 
 
 ## 📬 Connect With Me
-- 💼 [LinkedIn](https://linkedin.com/in/your-profile)
+- 💼 [LinkedIn](www.linkedin.com/in/prathameshsharma0504)
 - 📧 Email: sharmaprathamesh0504@gmail.com
